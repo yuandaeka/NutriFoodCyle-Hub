@@ -1,0 +1,299 @@
+README – NutriFoodCycle Hub Web App Conversion
+Project Overview
+
+NutriFoodCycle Hub adalah platform berbasis web yang menghubungkan tiga jenis pengguna dalam ekosistem ekonomi sirkular pangan:
+
+Waste Supplier – pengguna yang menyediakan limbah pangan
+Community Processor – komunitas yang mengolah limbah menjadi produk pangan
+Consumer / Buyer – pengguna yang membeli produk hasil olahan
+
+Platform ini memiliki fitur utama:
+
+Edukasi pengolahan pangan
+Marketplace limbah pangan
+Marketplace produk hasil olahan
+Kolaborasi komunitas pengolah
+Dashboard pengguna
+
+Saat ini UI sudah tersedia dalam index.html dan perlu dikonversi menjadi React + Vite web application.
+
+Development Goals
+
+Tujuan utama konversi ini adalah:
+
+Mengubah HTML statis menjadi React components
+Membuat struktur project React yang scalable
+Menambahkan routing halaman
+Membuat dashboard sistem
+Mengimplementasikan mock data marketplace
+Membuat aplikasi demo yang fully functional tanpa backend
+Tech Stack
+
+Framework yang harus digunakan:
+
+React
+Vite
+React Router
+CSS / Tailwind / CSS Modules (pilih salah satu)
+Functional Components
+Modern React Hooks
+Project Setup Tasks
+1. Initialize Project
+
+Checklist:
+
+ Create new React project using Vite
+ Install dependencies
+ Setup project folder structure
+ Configure global styling
+
+Command reference:
+
+npm create vite@latest nutrifoodcycle
+cd nutrifoodcycle
+npm install
+npm run dev
+
+Install router:
+
+npm install react-router-dom
+Folder Structure
+
+AI harus membuat struktur berikut:
+
+src
+│
+├── components
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── Features.jsx
+│   ├── CommunitySection.jsx
+│   ├── MarketplacePreview.jsx
+│   ├── EducationSection.jsx
+│   └── Footer.jsx
+│
+├── pages
+│   ├── Home.jsx
+│   ├── Dashboard.jsx
+│   ├── Marketplace.jsx
+│   ├── Community.jsx
+│   └── Education.jsx
+│
+├── layout
+│   └── MainLayout.jsx
+│
+├── data
+│   ├── marketplaceData.js
+│   ├── communityData.js
+│   └── educationData.js
+│
+├── context
+│   └── UserContext.jsx
+│
+├── assets
+│   ├── images
+│   └── icons
+│
+├── styles
+│   └── global.css
+│
+├── App.jsx
+└── main.jsx
+HTML Conversion Tasks
+
+AI harus mengonversi index.html menjadi React components.
+
+Checklist:
+
+ Extract Navbar
+ Extract Hero Section
+ Extract Features Section
+ Extract Community Section
+ Extract Marketplace Preview
+ Extract Education Section
+ Extract Footer
+
+Rules:
+
+Jangan menaruh HTML langsung di App.jsx
+Setiap section harus menjadi component reusable
+Routing System
+
+Gunakan React Router untuk membuat halaman berikut:
+
+Checklist:
+
+ / → Home Landing Page
+ /dashboard → User Dashboard
+ /marketplace → Marketplace
+ /community → Community Partners
+ /education → Educational Content
+
+Routing harus diatur di:
+
+App.jsx
+Landing Page Tasks
+
+Halaman Home harus memiliki section:
+
+Checklist:
+
+ Hero Section
+ Platform Ecosystem Explanation
+ Feature Cards
+ Community Showcase
+ Marketplace Preview
+ Educational Content
+ Call To Action
+ Footer
+Dashboard Development
+
+Dashboard harus menggunakan sidebar layout.
+
+Sidebar menu:
+
+Dashboard
+Waste Marketplace
+Community Partners
+Education
+My Supplies
+My Products
+Orders
+Profile
+
+Checklist:
+
+ Create sidebar navigation
+ Create dashboard widgets
+ Create activity summary
+ Display sustainability metrics
+
+Example widgets:
+
+Waste Supplied
+Products Processed
+Community Partners
+Marketplace Activity
+Marketplace System
+
+Marketplace memiliki dua kategori utama:
+
+1 Waste Materials
+
+Marketplace untuk limbah pangan.
+
+2 Processed Products
+
+Marketplace untuk produk hasil olahan.
+
+Checklist:
+
+ Create listing cards
+ Display product image
+ Display seller information
+ Display location
+ Display quantity
+
+Listing fields:
+
+title
+description
+quantity
+category
+location
+seller
+image
+User Role Simulation
+
+Platform harus mendukung 3 role user:
+
+Waste Supplier
+
+Features:
+
+ Create waste listing
+ View community requests
+Community Processor
+
+Features:
+
+ Browse waste materials
+ Request materials
+ Upload processed products
+Consumer
+
+Features:
+
+ Browse products
+ Purchase products
+
+Role system dapat disimulasikan menggunakan:
+
+React Context
+Mock user state
+Mock Data System
+
+Karena tidak ada backend, gunakan mock data.
+
+Checklist:
+
+ Create marketplace sample listings
+ Create community partner data
+ Create education articles
+ Load data into UI components
+UI Design Guidelines
+
+Design style harus mengikuti:
+
+Eco Sustainability Startup
+
+Characteristics:
+
+Green color palette
+Clean layout
+Modern startup design
+Rounded UI components
+Soft shadows
+Responsive grid layout
+
+Primary color:
+
+Green
+
+Supporting colors:
+
+Light green
+Earth tones
+White background
+Responsiveness
+
+UI harus responsif untuk:
+
+Desktop
+Tablet
+Mobile
+
+Checklist:
+
+ Responsive grid
+ Mobile navigation
+ Flexible cards
+ Responsive images
+Final Deliverables
+
+AI harus menghasilkan:
+
+Checklist:
+
+ Complete React + Vite project
+ Clean component structure
+ Working routing system
+ Mock marketplace system
+ Functional dashboard
+ Responsive UI
+ Ready to run locally
+
+Project harus bisa dijalankan dengan:
+
+npm install
+npm run dev

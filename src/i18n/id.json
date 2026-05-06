@@ -1,0 +1,145 @@
+{
+  "navbar": {
+    "title": "NutriFoodCycle Hub",
+    "home": "Beranda",
+    "marketplace": "Pasar",
+    "community": "Komunitas",
+    "education": "Edukasi",
+    "dashboard": "Dasbor",
+    "join_community": "Gabung Komunitas"
+  },
+  "hero": {
+    "badge": "Revolusi Sirkular",
+    "title": "Mengubah Limbah Pangan Menjadi Nilai Berkelanjutan",
+    "subtitle": "Bergabunglah di garis depan ekonomi pangan sirkular. Kami menjembatani penyumbang limbah dan pemroses inovatif untuk membangun ekosistem nutrisi tanpa limbah yang tangguh.",
+    "join_btn": "Gabung dengan Komunitas NutriFoodCycle",
+    "learn_btn": "Pelajari Lebih Lanjut"
+  },
+  "ecosystem": {
+    "title": "Ekosistem Kolaboratif Kami",
+    "subtitle": "Setiap peran sangat penting dalam menutup siklus. Temukan di mana Anda cocok dalam perjalanan NutriFoodCycle.",
+    "supplier_title": "Pemasok Limbah",
+    "supplier_desc": "Bisnis makanan dan rumah tangga yang menyumbangkan surplus organik ke aliran pemrosesan kami.",
+    "supplier_li1": "Insentif Pajak",
+    "supplier_li2": "Status Tanpa Limbah",
+    "supplier_link": "Mulai Berkontribusi",
+    "processor_title": "Pemroses Komunitas",
+    "processor_desc": "Pengusaha dan inovator yang mengubah limbah makanan mentah menjadi produk bernilai yang didaur ulang.",
+    "processor_li1": "Akses ke Bahan Baku",
+    "processor_li2": "Alat Bio-Teknologi",
+    "processor_btn": "Daftar untuk Memroses",
+    "consumer_title": "Pasar Konsumen",
+    "consumer_desc": "Konsumen sadar yang membeli makanan daur ulang berkelanjutan dan amandemen tanah organik.",
+    "consumer_li1": "Kualitas yang Dapat Dilacak",
+    "consumer_li2": "Hadiah Dampak",
+    "consumer_link": "Jelajahi Toko"
+  },
+  "features": {
+    "title": "Fitur Platform",
+    "subtitle": "Infrastruktur untuk dunia yang lebih baik, didukung oleh teknologi berbasis komunitas dan ilmu lingkungan.",
+    "f1_title": "Pendidikan Pemrosesan Makanan",
+    "f1_desc": "Kursus yang dikurasi tentang konversi bio yang aman dan manufaktur sirkular.",
+    "f2_title": "Pasar Limbah",
+    "f2_desc": "Pertukaran waktu nyata untuk mencari dan membuang sisa makanan.",
+    "f3_title": "Kemitraan Komunitas",
+    "f3_desc": "Terhubung dengan pusat-pusat lingkungan lokal untuk melokalkan dampak Anda.",
+    "f4_title": "Ekonomi Pangan Sirkular",
+    "f4_desc": "Logistik terintegrasi untuk memastikan tidak ada nutrisi yang keluar dari siklus."
+  },
+  "community_section": {
+    "badge": "Mitra Unggulan",
+    "title": "Reno Noodle: Memimpin Jalan",
+    "quote": "\"Dengan bermitra bersama NutriFoodCycle, kami telah mengurangi limbah organik kami sebesar 85% dan mengubah sisa sayuran kami menjadi bumbu organik kering premium untuk hidangan andalan kami.\"",
+    "link": "Jelajahi Perjalanan Mereka"
+  },
+  "marketplace_preview": {
+    "title": "Kebutuhan Daur Ulang",
+    "link": "Belanja Semua Produk",
+    "badge": "Terlaris"
+  },
+  "education_section": {
+    "title": "Denyut Keberlanjutan",
+    "subtitle": "Wawasan tentang masa depan pangan, limbah, dan kekayaan komunitas.",
+    "cat1": "Wawasan",
+    "cat2": "Pembaruan Teknologi",
+    "cat3": "Komunitas",
+    "a1_title": "5 Cara Menghasilkan Uang dari Surplus Dapur Anda",
+    "a1_desc": "Temukan bagaimana restoran skala kecil mengubah limbah menjadi aliran pendapatan baru...",
+    "a2_title": "Masa Depan Pemrosesan Bio di Tahun 2025",
+    "a2_desc": "Pandangan mendalam tentang enzim dan bakteri yang menggerakkan siklus pangan sirkular...",
+    "a3_title": "Dari Limbah ke Kekayaan: Cerita Lokal",
+    "a3_desc": "Bagaimana pusat lingkungan menciptakan lapangan kerja lokal melalui siklus makanan berkelanjutan...",
+    "link": "Baca Artikel"
+  },
+  "cta": {
+    "title": "Siap Menutup Siklus?",
+    "subtitle": "Bergabunglah dengan gerakan hari ini dan mulailah mengubah limbah makanan menjadi nilai bagi komunitas dan planet Anda.",
+    "btn_start": "Mulai Sekarang",
+    "btn_partner": "Bermitra dengan Kami"
+  },
+  "footer": {
+    "title": "NutriFoodCycle Hub",
+    "desc": "Memelihara masa depan yang berkelanjutan bersama melalui inovasi sirkular dan pemberdayaan masyarakat.",
+    "company": "Perusahaan",
+    "about": "Tentang Kami",
+    "report": "Laporan Keberlanjutan",
+    "roles": "Peran Mitra",
+    "legal": "Hukum",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Ketentuan Layanan",
+    "copyright": "© 2024 NutriFoodCycle Hub. Memelihara masa depan yang berkelanjutan bersama."
+  },
+  "dashboard": {
+    "menu": "Menu",
+    "tab_dashboard": "Dasbor",
+    "tab_supplies": "Pasokan Saya",
+    "tab_products": "Produk Saya",
+    "tab_orders": "Pesanan",
+    "tab_profile": "Profil",
+    "welcome": "Selamat datang kembali!",
+    "viewing_as": "Saat ini melihat sebagai:",
+    "switch_role": "Ganti Peran:",
+    "role_supplier": "Pemasok Limbah",
+    "role_processor": "Pemroses Komunitas",
+    "role_consumer": "Konsumen",
+    "create_listing": "Buat Daftar Baru",
+    "ph_title": "Judul",
+    "ph_desc": "Deskripsi",
+    "ph_qty": "Kuantitas (mis. 10 kg)",
+    "ph_price": "Harga (Rp)",
+    "ph_location": "Lokasi",
+    "btn_submit": "Kirim Daftar",
+    "recent": "Aktivitas Terkini",
+    "no_listings": "Tidak ada daftar yang ditemukan.",
+    "alert_success": "Daftar berhasil dibuat!",
+    "act_supplier": "Resto Lokal meminta sisa organik Anda.",
+    "act_processor": "Keripik daur ulang Anda telah dibeli!",
+    "act_consumer": "Pesanan Liquid Gold Plant Fuel Anda telah dikirim.",
+    "cat_waste": "Material Limbah",
+    "cat_processed": "Produk Makanan Olahan"
+  },
+  "marketplace": {
+    "title": "Pasar",
+    "subtitle": "Temukan produk makanan daur ulang dan cari bahan limbah organik.",
+    "filter_all": "Semua",
+    "filter_processed": "Makanan Olahan",
+    "filter_waste": "Material Limbah"
+  },
+  "community": {
+    "title": "Mitra Komunitas Kami",
+    "subtitle": "Temui para pahlawan lokal yang mengubah ekosistem pangan dari satu lingkungan ke lingkungan lainnya.",
+    "view_profile": "Lihat Profil",
+    "p1_role": "Mitra Unggulan",
+    "p1_desc": "Mengurangi limbah organik sebesar 85% dan mengubah sisa sayuran menjadi bumbu organik kering premium.",
+    "p2_role": "Pemroses Komunitas",
+    "p2_desc": "Memanggang roti padat nutrisi menggunakan sisa gandum dari tempat pembuatan bir lokal."
+  },
+  "education": {
+    "title": "Pusat Edukasi",
+    "subtitle": "Akses kursus dan artikel pilihan tentang bio-konversi yang aman, manufaktur melingkar, dan praktik bisnis yang berkelanjutan.",
+    "read_full": "Baca Artikel Lengkap",
+    "a1_desc": "Temukan bagaimana restoran skala kecil mengubah limbah menjadi sumber pendapatan baru. Dengan menganalisis kisah sukses lokal, kita bisa membuat panduan praktis untuk bisnis Anda.",
+    "a2_desc": "Penjelasan mendalam tentang enzim dan bakteri yang menggerakkan siklus pangan sirkular. Pelajari bagaimana lab modern mendemokratisasi akses ke alat bio-konversi yang kompleks.",
+    "a3_desc": "Bagaimana pusat lingkungan menciptakan lapangan kerja lokal melalui siklus pangan berkelanjutan. Jelajahi manfaat sosial-ekonomi dari mengadopsi model sirkular di pusat perkotaan."
+  }
+}

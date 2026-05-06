@@ -1,0 +1,145 @@
+{
+  "navbar": {
+    "title": "NutriFoodCycle Hub",
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "community": "Community",
+    "education": "Education",
+    "dashboard": "Dashboard",
+    "join_community": "Join Community"
+  },
+  "hero": {
+    "badge": "Circular Revolution",
+    "title": "Transform Food Waste into Sustainable Value",
+    "subtitle": "Join the forefront of the circular food economy. We bridge the gap between waste contributors and innovative processors to build a resilient, zero-waste nourishment ecosystem.",
+    "join_btn": "Join the NutriFoodCycle Community",
+    "learn_btn": "Learn More"
+  },
+  "ecosystem": {
+    "title": "Our Collaborative Ecosystem",
+    "subtitle": "Every role is vital in closing the loop. Discover where you fit in the NutriFoodCycle journey.",
+    "supplier_title": "Waste Supplier",
+    "supplier_desc": "Food businesses and households contributing organic surplus to our processing stream.",
+    "supplier_li1": "Tax Incentives",
+    "supplier_li2": "Zero-Waste Status",
+    "supplier_link": "Start Contributing",
+    "processor_title": "Community Processor",
+    "processor_desc": "Entrepreneurs and innovators transforming raw food waste into valuable upcycled products.",
+    "processor_li1": "Access to Raw Materials",
+    "processor_li2": "Bio-Tech Toolkit",
+    "processor_btn": "Apply to Process",
+    "consumer_title": "Consumer Marketplace",
+    "consumer_desc": "Conscious consumers purchasing sustainable, upcycled food and organic soil amendments.",
+    "consumer_li1": "Traceable Quality",
+    "consumer_li2": "Impact Rewards",
+    "consumer_link": "Browse Store"
+  },
+  "features": {
+    "title": "Platform Features",
+    "subtitle": "The infrastructure for a better world, powered by community-led technology and environmental science.",
+    "f1_title": "Food Processing Education",
+    "f1_desc": "Curated courses on safe bio-conversion and circular manufacturing.",
+    "f2_title": "Waste Marketplace",
+    "f2_desc": "A real-time exchange for sourcing and disposing of food residuals.",
+    "f3_title": "Community Partnership",
+    "f3_desc": "Connect with local neighborhood hubs to localize your impact.",
+    "f4_title": "Circular Food Economy",
+    "f4_desc": "Integrated logistics to ensure no nutrient leaves the cycle."
+  },
+  "community_section": {
+    "badge": "Featured Partner",
+    "title": "Reno Noodle: Leading the Way",
+    "quote": "\"By partnering with NutriFoodCycle, we've reduced our organic waste by 85% and turned our vegetable trimmings into premium dried organic seasonings for our signature bowls.\"",
+    "link": "Explore Their Journey"
+  },
+  "marketplace_preview": {
+    "title": "Upcycled Essentials",
+    "link": "Shop All Products",
+    "badge": "Best Seller"
+  },
+  "education_section": {
+    "title": "The Sustainability Pulse",
+    "subtitle": "Insights into the future of food, waste, and community wealth.",
+    "cat1": "Insights",
+    "cat2": "Tech Update",
+    "cat3": "Community",
+    "a1_title": "5 Ways to Monetize Your Kitchen's Surplus",
+    "a1_desc": "Discover how small-scale restaurants are turning waste into new revenue streams...",
+    "a2_title": "The Future of Bio-Processing in 2025",
+    "a2_desc": "A deep dive into the enzymes and bacteria powering the circular food loop...",
+    "a3_title": "From Waste to Wealth: Local Stories",
+    "a3_desc": "How neighborhood hubs are creating local jobs through sustainable food cycles...",
+    "link": "Read Article"
+  },
+  "cta": {
+    "title": "Ready to Close the Loop?",
+    "subtitle": "Join the movement today and start transforming food waste into value for your community and the planet.",
+    "btn_start": "Get Started Now",
+    "btn_partner": "Partner with Us"
+  },
+  "footer": {
+    "title": "NutriFoodCycle Hub",
+    "desc": "Nurturing a sustainable future together through circular innovation and community empowerment.",
+    "company": "Company",
+    "about": "About Us",
+    "report": "Sustainability Report",
+    "roles": "Partner Roles",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 NutriFoodCycle Hub. Nurturing a sustainable future together."
+  },
+  "dashboard": {
+    "menu": "Menu",
+    "tab_dashboard": "Dashboard",
+    "tab_supplies": "My Supplies",
+    "tab_products": "My Products",
+    "tab_orders": "Orders",
+    "tab_profile": "Profile",
+    "welcome": "Welcome back!",
+    "viewing_as": "Currently viewing as:",
+    "switch_role": "Switch Role:",
+    "role_supplier": "Waste Supplier",
+    "role_processor": "Community Processor",
+    "role_consumer": "Consumer",
+    "create_listing": "Create New Listing",
+    "ph_title": "Title",
+    "ph_desc": "Description",
+    "ph_qty": "Quantity (e.g. 10 lbs)",
+    "ph_price": "Price ($)",
+    "ph_location": "Location",
+    "btn_submit": "Submit Listing",
+    "recent": "Recent Activity",
+    "no_listings": "No listings found.",
+    "alert_success": "Listing created successfully!",
+    "act_supplier": "Local Resto requested your organic trimmings.",
+    "act_processor": "Your upcycled crisps were purchased!",
+    "act_consumer": "Your order of Liquid Gold Plant Fuel has shipped.",
+    "cat_waste": "Waste Material",
+    "cat_processed": "Processed Food Product"
+  },
+  "marketplace": {
+    "title": "Marketplace",
+    "subtitle": "Discover upcycled food products and source organic waste materials.",
+    "filter_all": "All",
+    "filter_processed": "Processed Food",
+    "filter_waste": "Waste Materials"
+  },
+  "community": {
+    "title": "Our Community Partners",
+    "subtitle": "Meet the local heroes who are transforming the food ecosystem one neighborhood at a time.",
+    "view_profile": "View Profile",
+    "p1_role": "Featured Partner",
+    "p1_desc": "Reducing organic waste by 85% and turning vegetable trimmings into premium dried organic seasonings.",
+    "p2_role": "Community Processor",
+    "p2_desc": "Baking nutrient-dense breads using upcycled spent grains from local breweries."
+  },
+  "education": {
+    "title": "Education Hub",
+    "subtitle": "Access curated courses and articles on safe bio-conversion, circular manufacturing, and sustainable business practices.",
+    "read_full": "Read Full Article",
+    "a1_desc": "Discover how small-scale restaurants are turning waste into new revenue streams. By analyzing local success stories, we can map out a practical guide for your business.",
+    "a2_desc": "A deep dive into the enzymes and bacteria powering the circular food loop. Learn how modern labs are democratizing access to complex bio-conversion tools.",
+    "a3_desc": "How neighborhood hubs are creating local jobs through sustainable food cycles. Explore the socio-economic benefits of adopting a circular model in urban centers."
+  }
+}
